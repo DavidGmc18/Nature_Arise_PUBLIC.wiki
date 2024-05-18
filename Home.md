@@ -1,8 +1,8 @@
 ![](https://cdn.modrinth.com/data/sBj82FD9/images/e4b99bc6ca1733e8449d4e76f6711f2ae3587f86.png)
 ![](https://img.shields.io/curseforge/dt/639540?style=for-the-badge&logo=curseforge&color=F16436&logoSize=auto)
 ![](https://img.shields.io/modrinth/dt/sBj82FD9?style=for-the-badge&logo=modrinth&color=00AF5C&logoSize=auto)
-![](https://img.shields.io/badge/wiki-grey?style=for-the-badge&logo=github&logoSize=auto)
 ![](https://img.shields.io/badge/Discord-grey?style=for-the-badge&logo=discord&logoSize=auto)
+![](https://img.shields.io/badge/wiki-grey?style=for-the-badge&logo=github&logoSize=auto)
 <br>
 <br>
 Welcome to the Nature Arise wiki!
