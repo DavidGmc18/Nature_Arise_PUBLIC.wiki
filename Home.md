@@ -11,8 +11,9 @@ Nature Arise is minecraft mod currently for Forge and Fabric.
 
 ***
 > Note that this wiki is written for newest version of NA.
-
 * [Worldgen](Worldgen)
+* [Regions](Regions)
+* [Biomes](Biomes)
 
 ***
 
