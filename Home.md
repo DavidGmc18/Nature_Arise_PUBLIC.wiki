@@ -2,7 +2,7 @@
 [![](https://img.shields.io/curseforge/dt/639540?style=for-the-badge&logo=curseforge&color=F16436&logoSize=auto)](https://www.curseforge.com/minecraft/mc-mods/nature-arise)
 [![](https://img.shields.io/modrinth/dt/sBj82FD9?style=for-the-badge&logo=modrinth&color=00AF5C&logoSize=auto)](https://modrinth.com/mod/nature-arise)
 [![](https://img.shields.io/badge/Discord-grey?style=for-the-badge&logo=discord&logoSize=auto)](https://discord.gg/qSwbXMVh6e)
-[![](https://img.shields.io/badge/wiki-grey?style=for-the-badge&logo=github&logoSize=auto)](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Home)
+[![](https://img.shields.io/badge/wiki-grey?style=for-the-badge&logo=github&logoSize=auto)](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki)
 <br>
 <br>
 Welcome to the Nature Arise wiki!
