@@ -12,8 +12,8 @@ Nature Arise is minecraft mod currently for Forge and Fabric.
 ***
 
 Wiki contents:
-* [Blocks and items](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Home/)
-* [Worldgen](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Home/)
+* [Blocks and items](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Blocks-and-Items)
+* [Worldgen](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Worldgen)
 
 ***
 
