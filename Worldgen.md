@@ -1,5 +1,3 @@
-# Worldgen
-
 How Nature Arise overhaul worldgen: 
 * 11 new [Biomes](TODO) 
 * Many new [worldgen features](TODO) (primarly used by NA biomes but some generates in vanilla biomes or globally)
