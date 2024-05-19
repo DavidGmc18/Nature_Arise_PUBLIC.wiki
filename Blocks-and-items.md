@@ -1,2 +1,2 @@
 # Blocks and Items
-This is list of NA blocks and itmes, that have functionality (if they ar enot here, they have only obvious functionality, same as vanilla variants or none)
+This is list of NA blocks and items, that have functionality worth mentioning (meaning you won’t find here obvious things).
