@@ -1,4 +1,3 @@
-# Biomes
 ### List of biomes:
 * Maple Forest
 * Mixed Forest
