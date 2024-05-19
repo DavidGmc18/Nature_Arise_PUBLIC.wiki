@@ -14,11 +14,11 @@ Nature Arise is minecraft mod currently for Forge and Fabric.
 
 ***
 > Note that this wiki is written and updated for newest version of NA.
-* [Worldgen](Worldgen)
-* [Regions](Regions)
-* [Biomes](Biomes)
-* [Blocks and items](Blocks-and-items)
-* [Config](Config)
+* [Worldgen](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Worldgen)
+* [Regions](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Regions)
+* [Biomes](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Biomes)
+* [Blocks and items](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Blocks-and-items)
+* [Config](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Config)
 
 <p align="center">
   <a href="https://billing.kinetichosting.net/aff.php?aff=151">
