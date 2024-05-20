@@ -13,6 +13,7 @@ Welcome to the Nature Arise wiki!
 Nature Arise is a minecraft mod currently for Forge and Fabric.
 
 ***
+> NA stnads for Nature Arise.  
 > Please note that this wiki is written and updated for the latest version of NA.
 * [Worldgen](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Worldgen)
 * [Regions](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Regions)
