@@ -1,7 +1,7 @@
 > ### What is region?
-> NA has multiple regions (Vanilla biome worldgen acts as region). Each one of them has its own biomes. For each biome is defined where it should generate base on climate patameters or just what Vanilla biomes it should replace. But each region has its own weight meaning there is cahnce if it will be chosen (if biomeX should be replced by biomeY it will only happend in Z% of chances due to region weight, thanks to that you can find both biomes in world).
+> NA has multiple regions (Vanilla biome worldgen acts as a region). Each one of them has its own biomes. For each biome, it is defined where it should generate based on climate parameters or just which Vanilla biomes it should replace. However, each region has its own weight, meaning there is a chance it will be chosen (if biomeX should be replaced by biomeY, it will only happen in Z% of chances due to region weight; thanks to that, you can find both biomes in the world).
 
-Weight of each region is configurable in [config](Conifg) aswell per biome toggle.
+The weight of each region is configurable in the [config](Conifg) as well as per biome toggles.
 
 ## Biomes in regions
 
