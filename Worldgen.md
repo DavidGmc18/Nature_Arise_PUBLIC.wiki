@@ -6,4 +6,4 @@ NA has [config](config), so you can configure mod how you want (region weight, p
 See [Regions](Regions) for more info.
 
 > ##  Biome generation
-> NA uses [TerraBlender](https://github.com/Glitchfiend/TerraBlender) for in world biome generation. Using TB allows for biome generation that is comapatible with (most of) other mods, thanks to [regions](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Regions).  
+> NA uses [TerraBlender](https://github.com/Glitchfiend/TerraBlender) for in world biome generation. Using TerraBlender allows for biome generation that is comapatible with (most) other mods, thanks to [regions](https://github.com/DavidGmc18/Nature_Arise_PUBLIC/wiki/Regions).  
