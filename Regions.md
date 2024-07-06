@@ -5,25 +5,19 @@ The weight of each region is configurable in the [config](Conifg) as well as per
 
 ## Biomes in regions
 
-### CommonRegion
-* Boreal Forest
+### First Region
 * Flower Taiga
 * Willow Swamp
-
-### RareRegion
-* Mixed Forest
-
-### MapleMarshRegion
-* Maple Forest
-* Maple Taiga
-* Marshalnd
-
-### FirRegion
-* Fir Forest
+* Boreal Forest
 * Old Growth Fir Forest
 * Snowy Fir Forest
-
-### CaveRegion
+* Mixed Forest
 * Frozen Caves
 
+### Second Region
+* Fir Forest
+* Marshland
 
+### Third Region
+* Maple Taiga
+* Maple Forest
